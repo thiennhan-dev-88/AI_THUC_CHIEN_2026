@@ -22,4 +22,4 @@ The shared team contact is `thien.nhan.tran.0808@gmail.com` and is shown as a `m
 
 ## Project status
 
-The UI and API are being implemented from `docs/`. Replace all sample profile copy before launch, then verify the full flow on desktop and mobile.
+The UI and API have been implemented from `docs/`. Replace all sample profile copy before launch, then verify the full flow on desktop and mobile.
