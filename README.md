@@ -16,9 +16,11 @@ Open <http://localhost:3000>.
 - `GET /api/members?role=ALL|PM|BA|FE|BE`
 - `GET /api/members/:id`
 
-List responses include summary fields only. The detail endpoint returns experience, featured projects, and contact links. Seed profiles intentionally use role labels and clearly marked sample copy until the team supplies approved names, biographies, projects, and contact details.
+List responses include summary fields only. The detail endpoint returns experience, featured projects, and contact links. The four role profiles are clearly marked sample content based on the GitHub Project backlog; replace them with approved biographies before launch.
+
+The shared team contact is `thien.nhan.tran.0808@gmail.com` and is shown as a `mailto:` link on the site. Individual contact links are intentionally left empty until provided.
 
 ## Project status
 
-The UI and API have been implemented from `docs/`. Replace the sample profile copy and contact information before launch, then verify the full flow on desktop and mobile.
+The UI and API are being implemented from `docs/`. Replace all sample profile copy before launch, then verify the full flow on desktop and mobile.
 
